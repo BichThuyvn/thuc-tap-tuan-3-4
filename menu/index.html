@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu</title>
+    <link rel="stylesheet" href="/dist/output.css" />
+    <!-- <link rel="stylesheet" href="/dish/output.css" /> -->
+    <!-- <link rel="stylesheet" href="/src/animations.css"> -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Thư viện  Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body>
+    <!-- 1. DÁN TOÀN BỘ PHẦN HEADER CỦA BẠN VÀO ĐÂY -->
+    <header>
+      <div class="nav p-4 pb-20">
+  <div class="grid-nav flex justify-between items-center">
+    <!-- 1. trái -->
+    <a class="logo" href="/">
+      <img src="/images/logo.svg" alt="logo" />
+    </a>
+    <!-- 2. phải -->
+    <nav class="hidden min-[992px]:flex nav-menu">
+      <a href="/menu/">Menu</a>
+      <a href="">Franchise</a>
+      <a href="">Sesonal</a>
+      <a href="">Blog/Recipes</a>
+    </nav>
+    <div class="flex justify-between items-center">
+      <div class="hidden md:flex btn-nav md:pr-4 lg:pr-0">
+        <a href="/contact/">Plan a visit</a>
+      </div>
+      <div>
+        <!-- nút hamberger -->
+        <details class="w-full min-[992px]:hidden">
+          <summary class="block list-none bar-3">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+              />
+            </svg>
+          </summary>
+          <!-- menu -->
+          <nav
+            class="z-40 fixed left-4 right-4 bg-white mt-6 px-6 py-3 rounded-3xl nav-menu flex flex-col"
+          >
+            <a href="/menu/">Menu</a>
+            <a href="">Franchise</a>
+            <a href="">Sesonal</a>
+            <a href="">Blog/Recipes</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </header>
+
+    <!-- 2. CHỖ NÀY LÀ NƠI 11TY SẼ BƠM NỘI DUNG CỦA TỪNG TRANG VÀO -->
+    <main>
+      <section class="hero-content">
+  <div class="my-container">
+    <div class="hero-menu-content my-scroll">
+      <div class="pre-title">The full menu</div>
+      <h1 class="main-title">
+        Everything we bake, all in one <span>place.</span>
+      </h1>
+      <p class="hero-menu-description">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta
+        consequatur eveniet 
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section-spacing">
+  <div class="my-container">
+    <div class="menu-wrapper my-scroll">
+      <div class="menu-category-list">
+        <a href="#breads" class="menu-category-badge">Breads</a>
+        <a href="#pastries" class="menu-category-badge">Pastries</a>
+        <a href="#cakes-savouries" class="menu-category-badge">Cakes & Savouries</a>
+        <a href="#savoury" class="menu-category-badge">Savoury</a>
+        <a href="#drinks" class="menu-category-badge">Drinks</a>
+      </div>
+      <div class="menu-list ">
+        <!-- menu-category*5 -->
+         
+        <!-- Dùng filter slug: "Cakes & Savouries" sẽ tự chuyển thành "cakes-savouries" -->
+        <div id="breads" class="menu-category my-scroll">
+          <div class="menu-header">
+            <!-- Tự động lấy tên key và viết hoa chữ cái đầu: Breads, Pastries... -->
+            <div class="menu-header-title">Breads</div>
+            <div class="menu-line"></div>
+          </div>
+          <div class="menu-category-item">
+            <div class="grid-menu-item">
+              <!-- menu-item*n biến -->
+              <!-- Lặp trực tiếp vào danh sách breads -->
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/country-sourthough.webp" alt="Country Sourdough" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Country Sourdough</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$8</div>
+      </div>
+      <div class="text-small">
+        48-hour ferment, crackling crust, soft open crumb inside.
+      </div>
+    </div>
+    <div class="menu-badge">EVERY DAY</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/seeded-rye.webp" alt="Seeded Rye" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Seeded Rye</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$9</div>
+      </div>
+      <div class="text-small">
+        Dense, dark, and nutty with toasted sunflower and flax.
+      </div>
+    </div>
+    <div class="menu-badge">FROM 6 AM</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Classic-Baguette.webp" alt="Classic Baguette" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Classic Baguette</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$4</div>
+      </div>
+      <div class="text-small">
+        Thin, shatter-crisp crust with a light, airy centre.
+      </div>
+    </div>
+    <div class="menu-badge">SELLS OUT FAST</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Honey-Wholegrain.webp" alt="Honey Wholegrain" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Honey Wholegrain</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$7.5</div>
+      </div>
+      <div class="text-small">
+        Soft sandwich loaf sweetened with a touch of local honey.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Olive-Ciabatta.webp" alt="Olive Ciabatta" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Olive Ciabatta</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$9</div>
+      </div>
+      <div class="text-small">
+        Open, chewy crumb studded with Kalamata olives.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Walnut_Fig-Loaf.webp" alt="Walnut &amp; Fig Loaf" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Walnut &amp; Fig Loaf</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$9</div>
+      </div>
+      <div class="text-small">
+        Open, chewy crumb studded with Kalamata olives.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dùng filter slug: "Cakes & Savouries" sẽ tự chuyển thành "cakes-savouries" -->
+        <div id="pastries" class="menu-category my-scroll">
+          <div class="menu-header">
+            <!-- Tự động lấy tên key và viết hoa chữ cái đầu: Breads, Pastries... -->
+            <div class="menu-header-title">Pastries</div>
+            <div class="menu-line"></div>
+          </div>
+          <div class="menu-category-item">
+            <div class="grid-menu-item">
+              <!-- menu-item*n biến -->
+              <!-- Lặp trực tiếp vào danh sách breads -->
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Butter-Croissant.webp" alt="Butter Croissant" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Butter Croissant</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$4.5</div>
+      </div>
+      <div class="text-small">
+        Laminated over three days with cultured French butter.
+      </div>
+    </div>
+    <div class="menu-badge">SELLS OUT FAST</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Cinnamon-Morning-Bun.webp" alt="Cinnamon Morning Bun" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Cinnamon Morning Bun</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$5.5</div>
+      </div>
+      <div class="text-small">
+        Flaky and caramelised, finished with orange zest sugar.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Pain-au-Chocolat.webp" alt="Pain au Chocolat" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Pain au Chocolat</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$5</div>
+      </div>
+      <div class="text-small">
+        Two batons of dark chocolate folded in buttery layers.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Almond-Croissant.webp" alt="Almond Croissant" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Almond Croissant</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$5</div>
+      </div>
+      <div class="text-small">
+        Yesterday&#39;s croissant reborn with frangipane and flaked almonds.
+      </div>
+    </div>
+    <div class="menu-badge">EVERY DAY</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Seasonal-Fruit-Danish.webp" alt="Seasonal Fruit Danish" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Seasonal Fruit Danish</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$5.5</div>
+      </div>
+      <div class="text-small">
+        Whatever fruit is best that week, on vanilla custard.
+      </div>
+    </div>
+    <div class="menu-badge">New this week</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/Kouign-Amann.webp" alt="Kouign-Amann" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Kouign-Amann</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$6</div>
+      </div>
+      <div class="text-small">
+        Caramelised, crackly, and gloriously over the top.
+      </div>
+    </div>
+    <div class="menu-badge">New this week</div>
+  </div>
+</div>
+
+              
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dùng filter slug: "Cakes & Savouries" sẽ tự chuyển thành "cakes-savouries" -->
+        <div id="cakes-and-savouries" class="menu-category my-scroll">
+          <div class="menu-header">
+            <!-- Tự động lấy tên key và viết hoa chữ cái đầu: Breads, Pastries... -->
+            <div class="menu-header-title">Cakes &amp; Savouries</div>
+            <div class="menu-line"></div>
+          </div>
+          <div class="menu-category-item">
+            <div class="grid-menu-item">
+              <!-- menu-item*n biến -->
+              <!-- Lặp trực tiếp vào danh sách breads -->
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/dark-chocolate-babka.webp" alt="Dark Chocolate Babka" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Dark Chocolate Babka</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$12</div>
+      </div>
+      <div class="text-small">
+        Twisted, glossy, generously layered with 70% chocolate.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/carrot-walnut-slice.webp" alt="Carrot &amp; Walnut Slice" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Carrot &amp; Walnut Slice</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$5.5</div>
+      </div>
+      <div class="text-small">
+        Spiced sponge under a thick cream cheese frosting.
+      </div>
+    </div>
+    <div class="menu-badge">EVERY DAY</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/lemon-tart.webp" alt="Lemon Tart" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Lemon Tart</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$6</div>
+      </div>
+      <div class="text-small">
+        Sharp, silky curd in a crisp shortcrust shell.
+      </div>
+    </div>
+    <div class="menu-badge">LIMITED DAILY</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/brown-butter-cookie.webp" alt="Brown Butter Cookie" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Brown Butter Cookie</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$3.5</div>
+      </div>
+      <div class="text-small">
+        Crisp edge, soft middle, sea salt on top.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/fudge-brownie.webp" alt="Fudge Brownie" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Fudge Brownie</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$4.5</div>
+      </div>
+      <div class="text-small">
+        Dense, dark, and just barely set in the centre.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/cardamom-knot.webp" alt="Cardamom Knot" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Cardamom Knot</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$4.5</div>
+      </div>
+      <div class="text-small">
+        Fragrant Scandi-style bun, best warm with coffee.
+      </div>
+    </div>
+    <div class="menu-badge">NEW THIS WEEK</div>
+  </div>
+</div>
+
+              
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dùng filter slug: "Cakes & Savouries" sẽ tự chuyển thành "cakes-savouries" -->
+        <div id="savoury" class="menu-category my-scroll">
+          <div class="menu-header">
+            <!-- Tự động lấy tên key và viết hoa chữ cái đầu: Breads, Pastries... -->
+            <div class="menu-header-title">Savoury</div>
+            <div class="menu-line"></div>
+          </div>
+          <div class="menu-category-item">
+            <div class="grid-menu-item">
+              <!-- menu-item*n biến -->
+              <!-- Lặp trực tiếp vào danh sách breads -->
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/rosemary-focaccia.webp" alt="Rosemary Focaccia" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Rosemary Focaccia</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$6</div>
+      </div>
+      <div class="text-small">
+        Olive oil rich, dimpled, and scattered with flaky salt.
+      </div>
+    </div>
+    <div class="menu-badge">LUNCHTIME BATCH</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/aged-cheddar-scone.webp" alt="Aged Cheddar Scone" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Aged Cheddar Scone</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$5.5</div>
+      </div>
+      <div class="text-small">
+        Sharp, flaky, and best split warm with butter.
+      </div>
+    </div>
+    <div class="menu-badge">FROM 8 AM</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/spiced-sausage-roll.webp" alt="Spiced Sausage Roll" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Spiced Sausage Roll</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$6</div>
+      </div>
+      <div class="text-small">
+        All-butter puff around a herby, peppery filling.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/greens-feta-quiche.webp" alt="Greens &amp; Feta Quiche" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Greens &amp; Feta Quiche</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$3.5</div>
+      </div>
+      <div class="text-small">
+        Seasonal greens and feta in a deep, buttery crust.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dùng filter slug: "Cakes & Savouries" sẽ tự chuyển thành "cakes-savouries" -->
+        <div id="drinks" class="menu-category my-scroll">
+          <div class="menu-header">
+            <!-- Tự động lấy tên key và viết hoa chữ cái đầu: Breads, Pastries... -->
+            <div class="menu-header-title">Drinks</div>
+            <div class="menu-line"></div>
+          </div>
+          <div class="menu-category-item">
+            <div class="grid-menu-item">
+              <!-- menu-item*n biến -->
+              <!-- Lặp trực tiếp vào danh sách breads -->
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/filter-coffee.webp" alt="Filter Coffee" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Filter Coffee</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$3.5</div>
+      </div>
+      <div class="text-small">
+        Locally roasted, changed seasonally, always black or white.
+      </div>
+    </div>
+    <div class="menu-badge">ALL DAY</div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/flat-white.webp" alt="Flat White" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Flat White</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$4</div>
+      </div>
+      <div class="text-small">
+        Double shot, silky milk, made by people who care.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/spiced-chai-latte.webp" alt="Spiced Chai Latte" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Spiced Chai Latte</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$6</div>
+      </div>
+      <div class="text-small">
+        House-brewed spice blend, steamed milk, no syrups.
+      </div>
+    </div>
+    <div class="menu-badge"></div>
+  </div>
+</div>
+
+              
+                <div class="menu-item">
+  <div class="menu-image-wrrap">
+    <img src="/images/real-hot-chocolate.webp" alt="Real Hot Chocolate" class="menu-image" />
+  </div>
+  <div class="menu-detail">
+    <div class="menu-info">
+      <div class="menu-heading">
+        <div class="menu-name">Real Hot Chocolate</div>
+        <div class="menu-line"></div>
+        <div class="menu-price">$4.5</div>
+      </div>
+      <div class="text-small">
+        Melted dark chocolate, not powder. Thick and serious.
+      </div>
+    </div>
+    <div class="menu-badge">WINTER ONLY</div>
+  </div>
+</div>
+
+              
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-allergens-spacing-bottom">
+  <div class="my-container">
+    <div class="grid-allergens-content my-scroll">
+      <div class="allergens-left">
+        <div class="allergens-icon-wrap">
+          <img src="/images//warning-icon.svg" alt="warning icon" class="allergens-icon" >
+        </div>
+        <div class="allergens-content">
+          <div class="allergens-title">A note on allergens</div>
+          <p class="text-gray-op60">Our kitchen works with wheat, nuts, dairy, and eggs every day, so we can't guarantee any item is fully free from traces. Ask our team in person and we'll always give you an honest answer about what's in each bake.</p>
+        </div>
+      </div>
+      <div class="allergens-right">
+        <a href="">Read more</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-spacing-bottom">
+  <div class="my-container">
+    <div class="cta-content my-scroll">
+      <div class="cta-top">
+        <div class="pre-title">Planning something bigger?</div>
+        <h2 class="cta-top-heading">Cakes and platters made to order.</h2>
+        <p class="cta-top-content">Tell us the occasion and we'll bake the centrepiece. Custom cakes and party orders start on the contact page.</p>
+      </div>
+      <div class="cta-bottom">
+        <a href="" class="cta-red">Start an order</a>
+        <a href="" class="cta-body">See seasonal specials</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <!-- 3. DÁN TOÀN BỘ PHẦN FOOTER CỦA BẠN VÀO ĐÂY -->
+    <footer>
+        <footer class="footer-section-spacing-top">
+  <div class="my-container">
+    <div class="footer-content my-scroll">
+      <div class="grid-footer-item">
+        <div class="footer-branch-info">
+          <a class="footer-logo"
+            ><img src="/images/logo-footer.svg" alt="logo footer"
+          /></a>
+          <div class="footer-branch-description">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto
+            harum sunt ab sed ipsa assumenda.
+          </div>
+          <div class="footer-social-list">
+            <!-- a*3 -->
+            <a href="" class="social-link">
+              <img src="/images/f.svg" alt="facebook" class="social-icon" />
+            </a>
+            <a href="" class="social-link">
+              <img src="/images/ins-f.svg" alt="facebook" class="social-icon" />
+            </a>
+            <a href="" class="social-link">
+              <img src="/images/y-f.svg" alt="facebook" class="social-icon" />
+            </a>
+          </div>
+        </div>
+        <div class="grid-footer-info">
+          <div class="grid-footer-menu">
+            <!-- item*2 -->
+            <div class="footer-menu-item">
+              <div class="footer-title">Pages links</div>
+              <div class="footer-links">
+                <a href="" class="footer-link">Home</a>
+                <a href="" class="footer-link">Menu</a>
+                <a href="" class="footer-link">Franchise</a>
+                <a href="" class="footer-link">Seasonal</a>
+                <a href="" class="footer-link">About</a>
+                <a href="" class="footer-link">Blog/Reciper</a>
+                <a href="" class="footer-link">Contact</a>
+              </div>
+            </div>
+            <!-- item*2 -->
+            <div class="footer-menu-item">
+              <div class="footer-title">Pages links</div>
+              <div class="footer-links">
+                <a href="" class="footer-link">Home</a>
+                <a href="" class="footer-link">Menu</a>
+                <a href="" class="footer-link">Franchise</a>
+                <a href="" class="footer-link">Seasonal</a>
+                <a href="" class="footer-link">About</a>
+                <a href="" class="footer-link">Blog/Reciper</a>
+                <a href="" class="footer-link">Contact</a>
+              </div>
+            </div>
+          </div>
+          <div class="footer-contact-info">
+            <h2 class="footer-title">Follow along</h2>
+            <div class="text-gray-5-op60">
+              Lorem ipsum dolor, sit amet consectetur adipisicing.
+            </div>
+            <div class="footer-button">
+              <a href="" class="footer-btn">
+                <img
+                  src="/images/youtube.svg"
+                  alt="youtube"
+                  class="footer-icon"
+                />
+                <div class="footer-btn-info">
+                  <div class="footer-btn-title">Ovenly on Youtube</div>
+                  <div class="text-12">Watch the 4 AM shift</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="grid-socail-gallery">
+        <div class="footer-divider"></div>
+        <div class="footer-gallery-info">
+          <div class="footer-gallery-top">
+            <h3 class="footer-gallery-title">
+              Follow the daily bake
+              <a href="" class="footer-gallery-link">@Ovenly</a>
+            </h3>
+            <a class="social-button">
+              <!-- icon -->
+              <img src="/images/ins.svg" alt="" class="icon-social" />
+              <div class="">Follow us</div>
+            </a>
+          </div>
+          <div class="grid-footer-gallery">
+            <div class="footer-gallery-item">
+              <img
+                src="/images/f-g-1.webp"
+                alt="gallery"
+                class="footer-gallery-img"
+              />
+            </div>
+            <div class="footer-gallery-item">
+              <img
+                src="/images/f-g-2.webp"
+                alt="gallery"
+                class="footer-gallery-img"
+              />
+            </div>
+            <div class="footer-gallery-item">
+              <img
+                src="/images/f-g-3.webp"
+                alt="gallery"
+                class="footer-gallery-img"
+              />
+            </div>
+            <div class="footer-gallery-item">
+              <img
+                src="/images/f-g-4.webp"
+                alt="gallery"
+                class="footer-gallery-img"
+              />
+            </div>
+            <div class="footer-gallery-item">
+              <img
+                src="/images/f-g-5.webp"
+                alt="gallery"
+                class="footer-gallery-img"
+              />
+            </div>
+            <div class="footer-gallery-item">
+              <img
+                src="/images/f-g-6.webp"
+                alt="gallery"
+                class="footer-gallery-img"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-copyright-info">
+          <div class="footer-copyright">
+            Design by <a href="" class="footer-copyright-link">Webestia</a>,
+            Powered by
+            <a href="" class="footer-copyright-link">Webflow</a>
+          </div>
+          <div class="footer-inner-info">
+            <a href="" class="footer-inner-link">Private</a>
+            <a href="" class="footer-inner-link">Allergen</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    </footer>
+
+    <!-- 4. CÁC THẺ SCRIPT CHUNG (Lenis, main.js...) -->
+     <!-- Thư viện Lenis -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="/js/lenis-init.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
