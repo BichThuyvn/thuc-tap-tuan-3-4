@@ -1,0 +1,175 @@
+/* =========================================
+   1. HIỆU HỨNG CHO PHẦN HERO (Chạy ngay khi load trang)
+   ========================================= */
+/* Gán hiệu ứng chung cho các con trong .hero-left */
+.hero-left > * {
+  animation: fadeInUp 0.8s ease var(--delay, 0s) both;
+}
+
+/* Định nghĩa độ trễ so le cho từng thành phần trong hero-left */
+.hero-left .left-title {
+  --delay: 0.2s;
+}
+.hero-left .content-left {
+  --delay: 0.4s;
+}
+.hero-left .btn {
+  --delay: 0.6s;
+}
+.hero-left .hero-client-hero {
+  --delay: 0.8s;
+}
+
+/* Hiệu ứng cho khối ảnh bên phải hero */
+.hero-right {
+  animation: fadeInUp 0.8s ease 0.5s both;
+}
+
+/* ==========================================================================
+   1. TRẠNG THÁI KHỞI TẠO (ẨN BAN ĐẦU)
+   ========================================================================== */
+.menu-content > *,
+.diff-left > *,
+.diff-right > *,
+.diff-info > *,
+.grid-schedule > *,
+.grid-contact > *,
+.section-title > *,
+.grid-testimonial-list > *,
+.grid-location-header > *,
+.grid-location-list > *,
+.footer-content > *,
+.footer-content .grid-footer-item,
+.footer-content .grid-footer-info > *,
+.hero-menu-content > *,
+.menu-wrapper > .menu-list {
+  opacity: 0;
+  transform: translateY(50px);
+  will-change: transform, opacity;
+}
+
+/* ==========================================================================
+   2. KHAI BÁO ANIMATION DÙNG CHUNG KHI CÓ CLASS .active
+   ========================================================================== */
+.menu-section-spacing.active .menu-content > *,
+.section-spacing-bottom.active .diff-left > *,
+.section-spacing-bottom.active .diff-right > *,
+.section-spacing-bottom.active .diff-info > *,
+.grid-schedule.active > *,
+.grid-schedule.active .schedule-caption,
+.grid-schedule.active .schedule-list,
+.section-title.active > *,
+.grid-contact.active > *,
+.grid-testimonial-list.active > *,
+.grid-location-header.active > *,
+.grid-location-list.active > *,
+.footer-content.active > *,
+.footer-content.active .grid-footer-item,
+.footer-content.active .grid-footer-item > *,
+.footer-content.active .grid-footer-info > *,
+.footer-content.active .grid-social-gallery,
+.hero-menu-content.active > *,
+.menu-wrapper.active > .menu-list,
+.grid-allergens-content.active,
+.cta-content.active > * {
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ==========================================================================
+   3. PHÂN BỔ ĐỘ TRỄ (STAGGER DELAY)
+   ========================================================================== */
+/* Nấc 1: 0.1s */
+.menu-section-spacing.active .menu-content > *:nth-child(1),
+.section-spacing-bottom.active .diff-left > *:nth-child(1),
+.section-spacing-bottom.active .diff-info > *:nth-child(1),
+.grid-schedule.active > *:nth-child(1),
+.grid-location-header.active .location-left,
+.hero-menu-content.active > *:nth-child(1),
+.section-title.active > *,
+.cta-content.active > *:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+/* Nấc 2: 0.2s */
+.menu-section-spacing.active .menu-content > *:nth-child(2),
+.section-spacing-bottom.active .diff-left > *:nth-child(2),
+.section-spacing-bottom.active .diff-info > *:nth-child(2),
+.grid-schedule.active .schedule-caption,
+.grid-testimonial-list.active > *:nth-child(1),
+.grid-location-header.active .location-right,
+.footer-content.active .grid-footer-item > *:nth-child(1),
+.hero-menu-content.active > *:nth-child(2),
+.cta-content.active > *:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+/* Nấc 3: 0.3s - 0.4s */
+.menu-section-spacing.active .menu-content > *:nth-child(3),
+.section-spacing-bottom.active .diff-left > *:nth-child(3),
+.section-spacing-bottom.active .diff-info > *:nth-child(3),
+.grid-schedule.active .schedule-list,
+.grid-testimonial-list.active > *:nth-child(2),
+.grid-location-list.active > *:nth-child(1),
+.footer-content.active .grid-footer-info > *:nth-child(1),
+.hero-menu-content.active > *:nth-child(3),
+.menu-wrapper.active > .menu-list {
+  animation-delay: 0.35s;
+}
+
+/* Nấc 4: 0.5s */
+.grid-schedule.active > *:nth-child(2),
+.menu-section-spacing.active .menu-content > *:nth-child(4),
+.grid-contact.active > *,
+.grid-testimonial-list.active > *:nth-child(3),
+.grid-location-list.active > *:nth-child(2),
+.footer-content.active .grid-social-gallery,
+.footer-content.active .grid-footer-info > *:nth-child(2) {
+  animation-delay: 0.5s;
+}
+
+/* Nấc 5: 0.6s - 0.8s (Các item dài) */
+.menu-section-spacing.active .menu-content > *:nth-child(5),
+.grid-testimonial-list.active > *:nth-child(4),
+.grid-location-list.active > *:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+.grid-testimonial-list.active > *:nth-child(5) {
+  animation-delay: 0.7s;
+}
+.grid-testimonial-list.active > *:nth-child(6) {
+  animation-delay: 0.8s;
+}
+
+/* Các phần tử bên phải cuộn riêng biệt */
+.section-spacing-bottom.active .diff-right > *:nth-child(1) {
+  animation-delay: 0.9s;
+}
+.section-spacing-bottom.active .diff-right > *:nth-child(2) {
+  animation-delay: 1.1s;
+}
+.section-spacing-bottom.active .diff-right > *:nth-child(3) {
+  animation-delay: 1.3s;
+}
+
+/* ==========================================================================
+   4. KEYFRAMES MƯỢT
+   ========================================================================== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 50px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* 
+      MENU
+*/
+.menu-category-badge.active {
+  background-color: #a63a2b;
+  color: white;
+}

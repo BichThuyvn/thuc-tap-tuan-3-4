@@ -1,0 +1,989 @@
+---
+layout: base.njk
+title: Trang Chủ
+---
+
+<body>
+  <!-- màn hình: sm, md, lg -->
+  <div class="my-container">
+    <!-- section 1 -->
+    <section class="hero-content lg:py-[16px]">
+      <div
+        class="grid-hero-content grid grid-cols-1 md:grid-cols-2 gap-6 py-12"
+      >
+        <div class="hero-left">
+          <h1 class="left-title md:text-[60px] lg:text-[80px]">
+            Baked by hand, warm by
+            <span class="text-orange-800">sunrise.</span>
+          </h1>
+          <p class="content-left">
+            A small-batch neighbourhood bakery making slow-fermented sourdough,
+            laminated pastries, and honest cakes. Everything from scratch, every
+            single morning.
+          </p>
+          <div class="btn">
+            <a
+              href=""
+              class="btn-menu-herol px-[30px] py-[8px] sm:px-[30px] sm:py-[12px]"
+              >See the menu</a
+            >
+            <a
+              href=""
+              class="btn-bakery px-[30px] py-[8px] sm:px-[30px] sm:py-[12px]"
+              >Find a bakery</a
+            >
+          </div>
+          <div class="hero-client-hero">
+            <div class="hero-client-list">
+              <img
+                class="inline-block h-12 w-12 rounded-full ring-2 ring-white"
+                src="https://images.unsplash.com/photo-1491528323818-fdd1faba62cc?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+                alt=""
+              />
+              <img
+                class="inline-block h-12 w-12 rounded-full ring-2 ring-white"
+                src="https://images.unsplash.com/photo-1550525811-e5869dd03032?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+                alt=""
+              />
+              <img
+                class="inline-block h-12 w-12 rounded-full ring-2 ring-white"
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2.25&w=256&h=256&q=80"
+                alt=""
+              />
+            </div>
+            <div class="small-text">
+              <strong>A neighbourhood favourite </strong>since 2014
+            </div>
+          </div>
+        </div>
+        <div class="hero-right relative h-[750px] md:h-[500px] lg:h-[620px]">
+          <div class="absolute pos">
+            <div class="media">
+              <div class="slide-item z-20">
+                <img
+                  src="images/slide1.webp"
+                  alt="slide1"
+                  class="w-full h-full"
+                />
+              </div>
+              <!-- slide 2: video z-10-->
+              <div class="z-10 slide-item">
+                <div class="relative w-full h-full">
+                  <video
+                    src="videos/video.mp4"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    id="myVideo"
+                    class="w-full h-full object-cover"
+                  ></video>
+                  <!-- icon tạm dừng/phát -->
+                  <button
+                    onclick="togglePlay()"
+                    id="playBtn"
+                    class="absolute right-4 bottom-1/2 bg-[#F1D3B6]/80 p-2 rounded-full"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      class="size-4"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M6.75 5.25a.75.75 0 01.75-.75H9a.75.75 0 01.75.75v13.5a.75.75 0 01-.75.75H7.5a.75.75 0 01-.75-.75V5.25zm7.5 0A.75.75 0 0115 4.5h1.5a.75.75 0 01.75.75v13.5a.75.75 0 01-.75.75H15a.75.75 0 01-.75-.75V5.25z"
+                        clip-rule="evenodd"
+                        id="iconPath"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <!-- slide 3 -->
+              <div class="slide-item">
+                <img
+                  src="images/slide2.webp"
+                  alt="slide2"
+                  class="z-10 w-full h-full"
+                />
+              </div>
+            </div>
+            <!-- bg-overlay -->
+            <div
+              class="absolute inset-0 bg-overlay z-30 pointer-events-none"
+            ></div>
+          </div>
+          <!-- process-bar -->
+          <div class="absolute left-6 right-6 bottom-6 gap-2 flex z-50">
+            <!-- khung nền bg-[#827C76]-->
+            <div class="bg-white/30 w-1/3 h-1.5 rounded-full overflow-hidden">
+              <!-- chạy js -->
+              <div class="h-full progress-fill bg-white w-0"></div>
+            </div>
+            <div class="bg-white/30 w-1/3 h-1.5 rounded-full overflow-hidden">
+              <div class="h-full progress-fill bg-white w-0"></div>
+            </div>
+            <div class="bg-white/30 w-1/3 h-1.5 rounded-full overflow-hidden">
+              <div class="h-full progress-fill bg-white w-0"></div>
+            </div>
+          </div>
+          <!-- <div class="absolute bg-black h-2 w-full left-4 right-4">1</div> -->
+        </div>
+      </div>
+    </section>
+  </div>
+  <!-- section 2 -->
+  <section class="marquee-section mt-2">
+    <div class="marquee-content">
+      <div class="marquee-list">
+        <!-- nhóm nd 1 -->
+        <div class="marquee-item">
+          <span>No preservatives</span>
+          <span class="text-amber-400">✦</span>
+          <span>Family run</span>
+          <span class="text-amber-400">✦</span>
+          <span>Slow fermented</span>
+          <span class="text-amber-400">✦</span>
+          <span>Stone milled flour</span>
+          <span class="text-amber-400">✦</span>
+          <span>Wood-fired oven</span>
+          <span class="text-amber-400">✦</span>
+        </div>
+        <!-- nhóm nd 2 -->
+        <div class="marquee-item">
+          <span>No preservatives</span>
+          <span class="text-amber-400">✦</span>
+          <span>Family run</span>
+          <span class="text-amber-400">✦</span>
+          <span>Slow fermented</span>
+          <span class="text-amber-400">✦</span>
+          <span>Stone milled flour</span>
+          <span class="text-amber-400">✦</span>
+          <span>Wood-fired oven</span>
+          <span class="text-amber-400">✦</span>
+        </div>
+        <!-- nhóm nd 3 -->
+        <div class="marquee-item">
+          <span>No preservatives</span>
+          <span class="text-amber-400">✦</span>
+          <span>Family run</span>
+          <span class="text-amber-400">✦</span>
+          <span>Slow fermented</span>
+          <span class="text-amber-400">✦</span>
+          <span>Stone milled flour</span>
+          <span class="text-amber-400">✦</span>
+          <span>Wood-fired oven</span>
+          <span class="text-amber-400">✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- sec 3 -->
+  <section class="menu-section-spacing my-scroll">
+    <div class="my-container">
+      <div class="menu-content">
+        <div class="menu-caption">
+          <div class="pre-title">The daily menu</div>
+          <h2 class="different-title">
+            What's on the <span class="text-orange">counter.</span>
+          </h2>
+          <p class="menu-decription">
+            Made in limited batches each morning. When the shelf empties, that's
+            it until tomorrow.
+          </p>
+        </div>
+        <!-- bread -->
+        <div class="menu-catogory">
+          <div class="menu-header">
+            <h3 class="heading-h6">Breads</h3>
+            <div class="menu-line"></div>
+          </div>
+          <div class="grid-menu">
+            <!-- khối 1 -->
+            <div class="menu-item">
+              <img
+                src="images/country-sourthough.webp"
+                alt="country-sourthough"
+                class="menu-image"
+              />
+              <div class="menu-detail">
+                <div class="menu-info">
+                  <div class="menu-heading">
+                    <div class="menu-name">Country Sourdough</div>
+                    <div class="menu-line"></div>
+                    <div class="menu-price">$8</div>
+                  </div>
+                  <div class="text-small">
+                    48-hour ferment, crackling crust, soft open crumb inside.
+                  </div>
+                </div>
+                <div class="menu-badge">Every day</div>
+              </div>
+            </div>
+            <!-- khối 2 -->
+            <div class="menu-item">
+              <img
+                src="images/seeded-rye.webp"
+                alt="Seeded Rye"
+                class="menu-image"
+              />
+              <div class="menu-detail">
+                <div class="menu-info">
+                  <div class="menu-heading">
+                    <div class="menu-name">Seeded Rye</div>
+                    <div class="menu-line"></div>
+                    <div class="menu-price">$9</div>
+                  </div>
+                  <div class="text-small">
+                    Dense, dark, and nutty with toasted sunflower and flax.
+                  </div>
+                </div>
+                <div class="menu-badge bg-[#E9B44C]">From 6 AM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Pastries -->
+        <div class="menu-catogory">
+          <div class="menu-header">
+            <h3 class="heading-h6">Pastries</h3>
+            <div class="menu-line"></div>
+          </div>
+          <div class="grid-menu">
+            <!-- khối 1 -->
+            <div class="menu-item">
+              <img
+                src="images/Butter-Croissant.webp"
+                alt="Butter Croissant"
+                class="menu-image"
+              />
+              <div class="menu-detail">
+                <div class="menu-info">
+                  <div class="menu-heading">
+                    <div class="menu-name">Butter Croissant</div>
+                    <div class="menu-line"></div>
+                    <div class="menu-price">$4.5</div>
+                  </div>
+                  <div class="text-small">
+                    Laminated over three days with cultured French butter.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- khối 2 -->
+            <div class="menu-item">
+              <img
+                src="images/Cinnamon Morning Bun.webp"
+                alt="Cinnamon Morning Bun"
+                class="menu-image"
+              />
+              <div class="menu-detail">
+                <div class="menu-info">
+                  <div class="menu-heading">
+                    <div class="menu-name">Cinnamon Morning Bun</div>
+                    <div class="menu-line"></div>
+                    <div class="menu-price">$5</div>
+                  </div>
+                  <div class="text-small">
+                    Flaky and caramelised, finished with orange zest sugar.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Cakes & Savouries -->
+        <div class="menu-catogory">
+          <div class="menu-header">
+            <h3 class="heading-h6">Cakes & Savouries</h3>
+            <div class="menu-line"></div>
+          </div>
+          <div class="grid-menu">
+            <!-- khối 1 -->
+            <div class="menu-item">
+              <img
+                src="images/Dark Chocolate Babka.webp"
+                alt="Dark Chocolate Babka"
+                class="menu-image"
+              />
+              <div class="menu-detail">
+                <div class="menu-info">
+                  <div class="menu-heading">
+                    <div class="menu-name">Dark Chocolate Babka</div>
+                    <div class="menu-line"></div>
+                    <div class="menu-price">$12</div>
+                  </div>
+                  <div class="text-small">
+                    Twisted, glossy, generously layered with 70% chocolate.
+                  </div>
+                </div>
+                <div class="menu-badge bg-[#D9A876]">Pre-order advised</div>
+              </div>
+            </div>
+            <!-- khối 2 -->
+            <div class="menu-item">
+              <img
+                src="images/Cinnamon Morning Bun.webp"
+                alt="Cinnamon Morning Bun"
+                class="menu-image"
+              />
+              <div class="menu-detail">
+                <div class="menu-info">
+                  <div class="menu-heading">
+                    <div class="menu-name">Rosemary Focaccia</div>
+                    <div class="menu-line"></div>
+                    <div class="menu-price">$9</div>
+                  </div>
+                  <div class="text-small">
+                    Olive oil rich, dimpled, and scattered with flaky salt.
+                  </div>
+                </div>
+                <div class="menu-badge bg-[#E6CABB]">Lunchtime batch</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="btn">
+          <a
+            href=""
+            class="btn-menu-cat px-[30px] py-[8px] sm:px-[30px] sm:py-[12px]"
+            >Brownse the full menu</a
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- sec 4 pb-120px-->
+  <section class="section-spacing-bottom my-scroll">
+    <div class="my-container">
+      <div class="">
+        <div class="grid-diffrent-content">
+          <div class="diff-left">
+            <div class="diff-info">
+              <div class="pre-title">Why it tastes different</div>
+              <h2 class="different-title-white">
+                Real bread takes <span class="text-orange">time.</span> We give
+                it plenty.
+              </h2>
+              <p class="text-gray-5-op60">
+                We started in a tiny home kitchen with one sourdough starter and
+                a stubborn belief that good bread can't be rushed. A decade
+                later, that same starter still leavens every loaf.
+              </p>
+            </div>
+            <!-- btn contact -->
+            <div class="diff-cta btn">
+              <a
+                href=""
+                class="btn-menu-herol btn-white-hover px-[30px] py-[8px] sm:px-[30px] sm:py-[12px]"
+                >Brown the full menu</a
+              >
+              <a
+                href=""
+                class="btn-social px-[20px] py-[12px] sm:px-[30px] sm:py-[12px]"
+              >
+                <img
+                  src="https://cdn.prod.website-files.com/6a8580098559a09c3fa0c3e5/6a86b25ccc1fe003114d9a44_a51ab7ed010a415170cd93a2a29d96dd_youtube-logo.svg"
+                  alt=""
+                  class="icon-social"
+                />
+                <div class="">Watch us bake</div>
+              </a>
+            </div>
+          </div>
+          <div class="diff-right">
+            <!-- khối 1 -->
+            <div class="diff-feature-item">
+              <!-- left -->
+              <div class="diff-feature-box">
+                <img
+                  src="images/block.svg"
+                  alt="block"
+                  class="diff-feature-icon"
+                />
+              </div>
+              <!-- right -->
+              <div class="diff-feature-info">
+                <div class="diff-feature-title">48 hours of fermentation</div>
+                <div class="diff-feature-decription">
+                  Slow overnight proofing builds flavour and makes every loaf
+                  easier to digest.
+                </div>
+              </div>
+            </div>
+            <!-- khối 2 -->
+            <div class="diff-feature-item">
+              <!-- left -->
+              <div class="diff-feature-box">
+                <img
+                  src="images/wheat-icon.svg"
+                  alt="wheat icon"
+                  class="diff-feature-icon"
+                />
+              </div>
+              <!-- right -->
+              <div class="diff-feature-info">
+                <div class="diff-feature-title">Stone-milled local flour</div>
+                <div class="diff-feature-decription">
+                  Milled fresh within fifty miles, so the grain keeps its
+                  character and nutrients.
+                </div>
+              </div>
+            </div>
+            <!-- khối 3 -->
+            <div class="diff-feature-item">
+              <!-- left -->
+              <div class="diff-feature-box">
+                <img
+                  src="images/water drop.svg"
+                  alt="water drop"
+                  class="diff-feature-icon"
+                />
+              </div>
+              <!-- right -->
+              <div class="diff-feature-info">
+                <div class="diff-feature-title">Wood-fired finish</div>
+                <div class="diff-feature-decription">
+                  Our oven gives every crust that deep colour and smoky edge no
+                  gas oven can fake.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section 5 -->
+  <section class="section-spacing-bottom">
+    <div class="my-container">
+      <div class="grid-schedule my-scroll">
+        <div class="schedule-left">
+          <div class="schedule-caption">
+            <div class="pre-title">Fresh out the oven</div>
+            <h2 class="different-title">
+              Know when your favourite
+              <span class="text-orange">lands.</span>
+            </h2>
+            <p class="text-gray-5-op60">
+              Different bakes come out at different hours. Time your visit right
+              and yours will still be warm.
+            </p>
+          </div>
+          <!-- 4 schedule -->
+          <div class="schedule-list">
+            <!-- schedule 1 -->
+            <div class="schedule-list-item">
+              <div class="chedule-timing-item">
+                <div class="schedule-timing-dot"></div>
+                <div class="schedule-time">6:00 AM</div>
+              </div>
+              <div class="schedule-info">
+                <div class="text-gray-1">Breads &amp; sourdough</div>
+                <p class="text-small">The first and biggest bake of the day</p>
+              </div>
+            </div>
+            <div class="schedule-divider"></div>
+            <!-- schedule 2 -->
+            <div class="schedule-list-item">
+              <div class="chedule-timing-item">
+                <div class="schedule-timing-dot text-[#B97B45]"></div>
+                <div class="schedule-time">7:00 AM</div>
+              </div>
+              <div class="schedule-info">
+                <div class="text-gray-1">Croissants &amp; pastries</div>
+                <p class="text-small">
+                  Laminated goods, straight from the second oven
+                </p>
+              </div>
+            </div>
+            <div class="schedule-divider"></div>
+            <!-- schedule 3  -->
+            <div class="schedule-list-item">
+              <div class="chedule-timing-item">
+                <div class="schedule-timing-dot text-[#A63A2B]"></div>
+                <div class="schedule-time">9:30 AM</div>
+              </div>
+              <div class="schedule-info">
+                <div class="text-gray-1">Cakes &amp; sweet slices</div>
+                <p class="text-small">
+                  Iced, finished, and in the display by mid-morning
+                </p>
+              </div>
+            </div>
+            <div class="schedule-divider"></div>
+            <!-- schedule 4  -->
+            <div class="schedule-list-item">
+              <div class="chedule-timing-item">
+                <div class="schedule-timing-dot text-[#E6CABB]"></div>
+                <div class="schedule-time">12:00 PM</div>
+              </div>
+              <div class="schedule-info">
+                <div class="text-gray-1">Focaccia &amp; savouries</div>
+                <p class="text-small">
+                  A lunchtime batch for sandwiches and sharing
+                </p>
+              </div>
+            </div>
+            <div class="schedule-divider"></div>
+          </div>
+        </div>
+        <div class="schedule-right">
+          <img
+            src="images/schedule-img.webp"
+            alt="schedule image"
+            class="schedule-img"
+          />
+          <div class="contect-info bg-slate-400">
+            <div class="contact-caption"></div>
+            <a href=""></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section 6 -->
+  <section class="section-spacing-bottom">
+    <div class="my-container">
+      <div class="grid-contact my-scroll">
+        <div class="contact-left">
+          <img
+            src="images/Image-contact-left.webp"
+            alt=""
+            class="contact-image"
+          />
+          <!-- bg-overlay -->
+          <div class="absolute inset-0 bg-overlay pointer-events-none"></div>
+          <!-- khối absolute -->
+          <div class="contact-info">
+            <div class="contact-caption">
+              <div class="pre-title text-white">Made to order</div>
+              <h2 class="contact-title">
+                Cakes for the days worth
+                <span class="text-orange">celebrating.</span>
+              </h2>
+              <p class="text-gray-5">
+                Birthdays, weddings, or no reason at all. Tell us the occasion
+                and our pastry team will bake something nobody forgets.
+              </p>
+            </div>
+            <div class="btn">
+              <a
+                href=""
+                class="btn-menu-herol btn-white-hover px-[30px] py-[8px] sm:px-[30px] sm:py-[12px]"
+                >Enquire about a cake</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <div class="contact-detail">
+            <div class="pre-title text-white">Feeding a crowd?</div>
+            <h2 class="contact-title">We take party orders.</h2>
+            <p class="text-gray-5">
+              Different bakes come out at different hours. Time your visit right
+              and yours will still be warm.
+            </p>
+          </div>
+          <div class="contact-list">
+            <!-- contact 1 -->
+            <div class="contact-item">
+              <div class="contact-wrap-icon">
+                <div class="contact-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-clock"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"
+                    />
+                    <path
+                      d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div class="contact-item-info">
+                <div class="contact-value">Notice needed</div>
+                <div class="text-gray-5">
+                  3 days ahead, 7 days for large events
+                </div>
+              </div>
+            </div>
+            <div class="contact-divider"></div>
+            <!-- contact 2 -->
+            <div class="contact-item">
+              <div class="contact-wrap-icon">
+                <div class="contact-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-phone preview-icon"
+                  >
+                    <path
+                      d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div class="contact-item-info">
+                <div class="contact-value">Notice needed</div>
+                <div class="text-gray-5">
+                  3 days ahead, 7 days for large events
+                </div>
+              </div>
+            </div>
+            <div class="contact-divider"></div>
+            <!-- contact 3 -->
+            <div class="contact-item">
+              <div class="contact-wrap-icon">
+                <div class="contact-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-envelope"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div class="contact-item-info">
+                <div class="contact-value">Notice needed</div>
+                <div class="text-gray-5">
+                  3 days ahead, 7 days for large events
+                </div>
+              </div>
+            </div>
+            <div class="contact-divider"></div>
+          </div>
+          <!-- btn -->
+          <div class="btn">
+            <a
+              href=""
+              class="btn-contact btn-white-hover px-[30px] py-[8px] sm:px-[30px] sm:py-[12px]"
+              >Plan a party order</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section 7 -->
+  <section class="section-spacing-bottom">
+    <div class="my-container">
+      <div class="section-title my-scroll">
+        <div class="testtimonial-caption">
+          <div class="testtimonial-section-title">
+            <div class="pre-title text-[#a63a2b]">Neighbourhood verdict</div>
+            <h2 class="different-title testtimonial-title">
+              People cross town for
+              <span class="text-orange">this.</span>
+            </h2>
+          </div>
+          <div class="testtimonial-badge">
+            <div class="testtimonial-icon">
+              <img
+                src="images/testtimonial_icon.svg"
+                alt="testtimonial icon"
+                class=""
+              />
+            </div>
+            <div class="testtimonial-text">
+              <span class="text-gray-1">4.9</span> from 800+ reviews
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="grid-testimonial-list my-scroll">
+        <!-- testimonial-item 1 -->
+        <div class="testimonial-item bg-white">
+          <div class="testimonial-content">
+            <h3 class="text-testimonial">"</h3>
+            <p class="testimonial-preview">
+              The sourdough ruined supermarket bread for me forever. I plan my
+              Saturday around the 6 AM bake and I regret nothing.
+            </p>
+          </div>
+          <div class="testimonial-client-info">
+            <img
+              src="images/avatar1.webp"
+              alt=""
+              class="testimonial-client-avatar"
+            />
+            <div class="testimonial-client-detail">
+              <div class="testimonial-client-name">Sarah M.</div>
+              <div class="testimonial-client-role">Regular since 2019</div>
+            </div>
+          </div>
+        </div>
+        <!-- testimonial-item 2 -->
+        <div class="testimonial-item bg-[#E9B44C]">
+          <div class="testimonial-content">
+            <h3 class="text-testimonial">"</h3>
+            <p class="testimonial-preview text-[#3a2418]">
+              The sourdough ruined supermarket bread for me forever. I plan my
+              Saturday around the 6 AM bake and I regret nothing.
+            </p>
+          </div>
+          <div class="testimonial-client-info">
+            <img
+              src="images/avatar2.webp"
+              alt=""
+              class="testimonial-client-avatar"
+            />
+            <div class="testimonial-client-detail text-[#3a2418]">
+              <div class="testimonial-client-name">Sarah M.</div>
+              <div class="testimonial-client-role">Regular since 2019</div>
+            </div>
+          </div>
+        </div>
+        <!-- testimonial-item 3 -->
+        <div class="testimonial-item bg-white">
+          <div class="testimonial-content">
+            <h3 class="text-testimonial">"</h3>
+            <p class="testimonial-preview">
+              The sourdough ruined supermarket bread for me forever. I plan my
+              Saturday around the 6 AM bake and I regret nothing.
+            </p>
+          </div>
+          <div class="testimonial-client-info">
+            <img
+              src="images/avatar1.webp"
+              alt=""
+              class="testimonial-client-avatar"
+            />
+            <div class="testimonial-client-detail">
+              <div class="testimonial-client-name">Sarah M.</div>
+              <div class="testimonial-client-role">Regular since 2019</div>
+            </div>
+          </div>
+        </div>
+        <!-- testimonial-item 4 -->
+        <div class="testimonial-item bg-[#E6CABB]">
+          <div class="testimonial-content">
+            <h3 class="text-testimonial">"</h3>
+            <p class="testimonial-preview text-[#3a2418]">
+              The sourdough ruined supermarket bread for me forever. I plan my
+              Saturday around the 6 AM bake and I regret nothing.
+            </p>
+          </div>
+          <div class="testimonial-client-info">
+            <img
+              src="images/avatar1.webp"
+              alt=""
+              class="testimonial-client-avatar"
+            />
+            <div class="testimonial-client-detail text-[#3a2418]">
+              <div class="testimonial-client-name">Sarah M.</div>
+              <div class="testimonial-client-role">Regular since 2019</div>
+            </div>
+          </div>
+        </div>
+        <!-- testimonial-item 5 -->
+        <div class="testimonial-item bg-white">
+          <div class="testimonial-content">
+            <h3 class="text-testimonial">"</h3>
+            <p class="testimonial-preview">
+              The sourdough ruined supermarket bread for me forever. I plan my
+              Saturday around the 6 AM bake and I regret nothing.
+            </p>
+          </div>
+          <div class="testimonial-client-info">
+            <img
+              src="images/avatar1.webp"
+              alt=""
+              class="testimonial-client-avatar"
+            />
+            <div class="testimonial-client-detail">
+              <div class="testimonial-client-name">Sarah M.</div>
+              <div class="testimonial-client-role">Regular since 2019</div>
+            </div>
+          </div>
+        </div>
+        <!-- testimonial-item 6 -->
+        <div class="testimonial-item bg-[#3A2418]">
+          <div class="testimonial-content">
+            <h3 class="text-testimonial">"</h3>
+            <p class="testimonial-preview text-[#f6eedf]">
+              The sourdough ruined supermarket bread for me forever. I plan my
+              Saturday around the 6 AM bake and I regret nothing.
+            </p>
+          </div>
+          <div class="testimonial-client-info">
+            <img
+              src="images/avatar1.webp"
+              alt=""
+              class="testimonial-client-avatar"
+            />
+            <div class="testimonial-client-detail text-[#f6eedf]">
+              <div class="testimonial-client-name">Sarah M.</div>
+              <div class="testimonial-client-role">Regular since 2019</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section 8 -->
+  <section class="section-spacing-bottom">
+    <div class="my-container">
+      <!-- title -->
+      <div class="section-location-title">
+        <div class="grid-location-header my-scroll">
+          <!-- header left -->
+          <div class="location-left">
+            <div class="pre-title">Come say hello</div>
+            <h2 class="location-title">
+              Three ovens, one
+              <span class="text-orange">standard.</span>
+            </h2>
+          </div>
+          <div class="location-right">
+            <div class="btn">
+              <a
+                href=""
+                class="btn-location px-[30px] py-[8px] sm:px-[30px] sm:py-[12px]"
+                >View on locations</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- list -->
+      <div class="grid-location-list my-scroll">
+        <!-- card 1-->
+        <div class="location-card">
+          <div class="location-img-holder">
+            <img
+              src="images/location1.webp"
+              alt="location image"
+              class="location-image"
+            />
+            <div class="location-badge">The original</div>
+          </div>
+          <div class="location-content">
+            <div class="location-info">
+              <h3 class="heading-h6">Baker Street</h3>
+              <div class="location-list">
+                <div class="location-item">
+                  <img
+                    src="images/icon-location-1.svg"
+                    alt="icon location"
+                    class="location-icon"
+                  />
+                  <div>142 Baker Street, Portland, OR 97201</div>
+                </div>
+                <div class="location-item">
+                  <img
+                    src="images/icon-location-2.svg"
+                    alt="icon location"
+                    class="location-icon"
+                  />
+                  <div class="location-detail">
+                    <div>142 Baker Street, Portland, OR 97201</div>
+                    <div>Weekends 7 AM until sold out</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="location-link">Get direction</div>
+          </div>
+        </div>
+        <!-- card 2-->
+        <div class="location-card">
+          <div class="location-img-holder">
+            <img
+              src="images/location2.webp"
+              alt="location image"
+              class="location-image"
+            />
+            <div class="location-badge">The original</div>
+          </div>
+          <div class="location-content">
+            <div class="location-info">
+              <h3 class="heading-h6">Baker Street</h3>
+              <div class="location-list">
+                <div class="location-item">
+                  <img
+                    src="images/icon-location-1.svg"
+                    alt="icon location"
+                    class="location-icon"
+                  />
+                  <div>142 Baker Street, Portland, OR 97201</div>
+                </div>
+                <div class="location-item">
+                  <img
+                    src="images/icon-location-2.svg"
+                    alt="icon location"
+                    class="location-icon"
+                  />
+                  <div class="location-detail">
+                    <div>142 Baker Street, Portland, OR 97201</div>
+                    <div>Weekends 7 AM until sold out</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="location-link">Get direction</div>
+          </div>
+        </div>
+        <!-- card 3-->
+        <div class="location-card">
+          <div class="location-img-holder">
+            <img
+              src="images/location3.webp"
+              alt="location image"
+              class="location-image"
+            />
+            <div class="location-badge">The original</div>
+          </div>
+          <div class="location-content">
+            <div class="location-info">
+              <h3 class="heading-h6">Baker Street</h3>
+              <div class="location-list">
+                <div class="location-item">
+                  <img
+                    src="images/icon-location-1.svg"
+                    alt="icon location"
+                    class="location-icon"
+                  />
+                  <div>142 Baker Street, Portland, OR 97201</div>
+                </div>
+                <div class="location-item">
+                  <img
+                    src="images/icon-location-2.svg"
+                    alt="icon location"
+                    class="location-icon"
+                  />
+                  <div class="location-detail">
+                    <div>142 Baker Street, Portland, OR 97201</div>
+                    <div>Weekends 7 AM until sold out</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a href="" class="location-link">Get direction</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- footer -->
+</body>

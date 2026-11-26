@@ -1,0 +1,89 @@
+---
+layout: base.njk
+title: Menu
+---
+<section class="hero-content">
+  <div class="my-container">
+    <div class="hero-menu-content my-scroll">
+      <div class="pre-title">The full menu</div>
+      <h1 class="main-title">
+        Everything we bake, all in one <span>place.</span>
+      </h1>
+      <p class="hero-menu-description">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta
+        consequatur eveniet 
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section-spacing">
+  <div class="my-container">
+    <div class="menu-wrapper my-scroll">
+      <div class="menu-category-list">
+        <a href="#breads" class="menu-category-badge">Breads</a>
+        <a href="#pastries" class="menu-category-badge">Pastries</a>
+        <a href="#cakes-savouries" class="menu-category-badge">Cakes & Savouries</a>
+        <a href="#savoury" class="menu-category-badge">Savoury</a>
+        <a href="#drinks" class="menu-category-badge">Drinks</a>
+      </div>
+      <div class="menu-list ">
+        <!-- menu-category*5 -->
+         {% for categoryName, items in menu %}
+        <!-- Dùng filter slug: "Cakes & Savouries" sẽ tự chuyển thành "cakes-savouries" -->
+        <div id="{{ categoryName | slug }}" class="menu-category my-scroll">
+          <div class="menu-header">
+            <!-- Tự động lấy tên key và viết hoa chữ cái đầu: Breads, Pastries... -->
+            <div class="menu-header-title">{{ categoryName | title }}</div>
+            <div class="menu-line"></div>
+          </div>
+          <div class="menu-category-item">
+            <div class="grid-menu-item">
+              <!-- menu-item*n biến -->
+              <!-- Lặp trực tiếp vào danh sách breads -->
+              {% for item in items %}
+                {% include "menu-item.njk" %}
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-allergens-spacing-bottom">
+  <div class="my-container">
+    <div class="grid-allergens-content my-scroll">
+      <div class="allergens-left">
+        <div class="allergens-icon-wrap">
+          <img src="/images//warning-icon.svg" alt="warning icon" class="allergens-icon" >
+        </div>
+        <div class="allergens-content">
+          <div class="allergens-title">A note on allergens</div>
+          <p class="text-gray-op60">Our kitchen works with wheat, nuts, dairy, and eggs every day, so we can't guarantee any item is fully free from traces. Ask our team in person and we'll always give you an honest answer about what's in each bake.</p>
+        </div>
+      </div>
+      <div class="allergens-right">
+        <a href="">Read more</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-spacing-bottom">
+  <div class="my-container">
+    <div class="cta-content my-scroll">
+      <div class="cta-top">
+        <div class="pre-title">Planning something bigger?</div>
+        <h2 class="cta-top-heading">Cakes and platters made to order.</h2>
+        <p class="cta-top-content">Tell us the occasion and we'll bake the centrepiece. Custom cakes and party orders start on the contact page.</p>
+      </div>
+      <div class="cta-bottom">
+        <a href="" class="cta-red">Start an order</a>
+        <a href="" class="cta-body">See seasonal specials</a>
+      </div>
+    </div>
+  </div>
+</section>

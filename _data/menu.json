@@ -1,0 +1,191 @@
+{
+  "breads": [
+    {
+      "name": "Country Sourdough",
+      "desc": "48-hour ferment, crackling crust, soft open crumb inside.",
+      "price": "$8",
+      "image": "/images/country-sourthough.webp",
+      "badge": "EVERY DAY"
+    },
+    {
+      "name": "Seeded Rye",
+      "desc": "Dense, dark, and nutty with toasted sunflower and flax.",
+      "price": "$9",
+      "image": "/images/seeded-rye.webp",
+      "badge": "FROM 6 AM"
+    },
+    {
+      "name": "Classic Baguette",
+      "desc": "Thin, shatter-crisp crust with a light, airy centre.",
+      "price": "$4",
+      "image": "/images/Classic-Baguette.webp",
+      "badge": "SELLS OUT FAST"
+    },
+    {
+      "name": "Honey Wholegrain",
+      "desc": "Soft sandwich loaf sweetened with a touch of local honey.",
+      "price": "$7.5",
+      "image": "/images/Honey-Wholegrain.webp"
+    },
+    {
+      "name": "Olive Ciabatta",
+      "desc": "Open, chewy crumb studded with Kalamata olives.",
+      "price": "$9",
+      "image": "/images/Olive-Ciabatta.webp"
+    },
+    {
+      "name": "Walnut & Fig Loaf",
+      "desc": "Open, chewy crumb studded with Kalamata olives.",
+      "price": "$9",
+      "image": "/images/Walnut_Fig-Loaf.webp"
+    }
+  ],
+  "pastries": [
+    {
+      "name": "Butter Croissant",
+      "desc": "Laminated over three days with cultured French butter.",
+      "price": "$4.5",
+      "image": "/images/Butter-Croissant.webp",
+      "badge": "SELLS OUT FAST"
+    },
+    {
+      "name": "Cinnamon Morning Bun",
+      "desc": "Flaky and caramelised, finished with orange zest sugar.",
+      "price": "$5.5",
+      "image": "/images/Cinnamon-Morning-Bun.webp",
+      "badge": ""
+    },
+    {
+      "name": "Pain au Chocolat",
+      "desc": "Two batons of dark chocolate folded in buttery layers.",
+      "price": "$5",
+      "image": "/images/Pain-au-Chocolat.webp",
+      "badge": ""
+    },
+    {
+      "name": "Almond Croissant",
+      "desc": "Yesterday's croissant reborn with frangipane and flaked almonds.",
+      "price": "$5",
+      "image": "/images/Almond-Croissant.webp",
+      "badge": "EVERY DAY"
+    },
+    {
+      "name": "Seasonal Fruit Danish",
+      "desc": "Whatever fruit is best that week, on vanilla custard.",
+      "price": "$5.5",
+      "image": "/images/Seasonal-Fruit-Danish.webp",
+      "badge": "New this week"
+    },
+    {
+      "name": "Kouign-Amann",
+      "desc": "Caramelised, crackly, and gloriously over the top.",
+      "price": "$6",
+      "image": "/images/Kouign-Amann.webp",
+      "badge": "New this week"
+    }
+  ],
+  "cakes & savouries": [
+    {
+      "name": "Dark Chocolate Babka",
+      "desc": "Twisted, glossy, generously layered with 70% chocolate.",
+      "price": "$12",
+      "image": "/images/dark-chocolate-babka.webp",
+      "badge": ""
+    },
+    {
+      "name": "Carrot & Walnut Slice",
+      "desc": "Spiced sponge under a thick cream cheese frosting.",
+      "price": "$5.5",
+      "image": "/images/carrot-walnut-slice.webp",
+      "badge": "EVERY DAY"
+    },
+    {
+      "name": "Lemon Tart",
+      "desc": "Sharp, silky curd in a crisp shortcrust shell.",
+      "price": "$6",
+      "image": "/images/lemon-tart.webp",
+      "badge": "LIMITED DAILY"
+    },
+    {
+      "name": "Brown Butter Cookie",
+      "desc": "Crisp edge, soft middle, sea salt on top.",
+      "price": "$3.5",
+      "image": "/images/brown-butter-cookie.webp",
+      "badge": ""
+    },
+    {
+      "name": "Fudge Brownie",
+      "desc": "Dense, dark, and just barely set in the centre.",
+      "price": "$4.5",
+      "image": "/images/fudge-brownie.webp",
+      "badge": ""
+    },
+    {
+      "name": "Cardamom Knot",
+      "desc": "Fragrant Scandi-style bun, best warm with coffee.",
+      "price": "$4.5",
+      "image": "/images/cardamom-knot.webp",
+      "badge": "NEW THIS WEEK"
+    }
+  ],
+  "savoury": [
+    {
+      "name": "Rosemary Focaccia",
+      "desc": "Olive oil rich, dimpled, and scattered with flaky salt.",
+      "price": "$6",
+      "image": "/images/rosemary-focaccia.webp",
+      "badge": "LUNCHTIME BATCH"
+    },
+    {
+      "name": "Aged Cheddar Scone",
+      "desc": "Sharp, flaky, and best split warm with butter.",
+      "price": "$5.5",
+      "image": "/images/aged-cheddar-scone.webp",
+      "badge": "FROM 8 AM"
+    },
+    {
+      "name": "Spiced Sausage Roll",
+      "desc": "All-butter puff around a herby, peppery filling.",
+      "price": "$6",
+      "image": "/images/spiced-sausage-roll.webp",
+      "badge": ""
+    },
+    {
+      "name": "Greens & Feta Quiche",
+      "desc": "Seasonal greens and feta in a deep, buttery crust.",
+      "price": "$3.5",
+      "image": "/images/greens-feta-quiche.webp",
+      "badge": ""
+    }
+  ],
+  "drinks": [
+    {
+      "name": "Filter Coffee",
+      "desc": "Locally roasted, changed seasonally, always black or white.",
+      "price": "$3.5",
+      "image": "/images/filter-coffee.webp",
+      "badge": "ALL DAY"
+    },
+    {
+      "name": "Flat White",
+      "desc": "Double shot, silky milk, made by people who care.",
+      "price": "$4",
+      "image": "/images/flat-white.webp",
+      "badge": ""
+    },
+    {
+      "name": "Spiced Chai Latte",
+      "desc": "House-brewed spice blend, steamed milk, no syrups.",
+      "price": "$6",
+      "image": "/images/spiced-chai-latte.webp",
+      "badge": ""
+    },
+    {
+      "name": "Real Hot Chocolate",
+      "desc": "Melted dark chocolate, not powder. Thick and serious.",
+      "price": "$4.5",
+      "image": "/images/real-hot-chocolate.webp",
+      "badge": "WINTER ONLY"
+    }
+  ]
+}

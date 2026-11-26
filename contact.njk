@@ -1,0 +1,482 @@
+---
+layout: base.njk
+title: Contact
+---
+
+<section class="hero-form" id="hero-form">
+  <div class="my-container">
+    <div class="section-contact-title">
+      <div class="hero-contact-caption">
+        <div class="pre-title">Say hello</div>
+        <h1 class="main-title">
+          Everything we bake, all in one <span>place.</span>
+        </h1>
+        <p class="hero-menu-description">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta
+          consequatur eveniet
+        </p>
+      </div>
+    </div>
+    <div class="grid-hero-contact">
+      <div class="hero-contact-left">
+        <div class="hero-contact-info">
+          <div class="pre-title">drop us a line</div>
+          <h2 class="heading-5">What can we bake for you?</h2>
+          <p class="hero-contact-desc">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, ut!
+          </p>
+        </div>
+        <!-- form -->
+        <div class="hero-contact-wrapper">
+          <form id="contact-form" class="hero-contact-from" novalidate>
+            <!-- *2 -->
+            <div class="grid-input-group">
+              <!-- *2 -->
+              <div class="input-group">
+                <label for="name" class="field-title">Full name*</label>
+                <input
+                  id="name"
+                  type="text"
+                  name="name"
+                  maxlength="256"
+                  placeholder="Nhập tên"
+                  class="form-input"
+                />
+                <span class="error-text"></span>
+              </div>
+              <div class="input-group">
+                <label for="email" class="field-title">Email*</label>
+                <input
+                  id="email"
+                  type="text"
+                  name="email"
+                  maxlength="256"
+                  placeholder="Nhập email"
+                  class="form-input"
+                />
+                <span class="error-text"></span>
+              </div>
+            </div>
+            <div class="grid-input-group">
+              <!-- *2 -->
+              <div class="input-group">
+                <label for="phone" class="field-title">Phone*</label>
+                <input
+                  id="phone"
+                  type="tel"
+                  name="phone"
+                  maxlength="10"
+                  placeholder="Nhập sđt"
+                  class="form-input"
+                />
+                <span class="error-text"></span>
+              </div>
+              <div class="input-group">
+                <label for="select" class="field-title"
+                  >I'm getting in touch about*</label
+                >
+                <select
+                  name="select"
+                  id="select"
+                  class="form-select form-input"
+                >
+                  <!-- js -->
+                  <option value="">Select ...</option>
+                  <option value="General question">General question</option>
+                  <option value="Custom cake">Custom cake</option>
+                  <option value="Party order">Party order</option>
+                  <option value="Seasonal special">Seasonal special</option>
+                  <option value="Press or partnership">
+                    Press or partnership
+                  </option>
+                </select>
+                <span class="error-text"></span>
+              </div>
+            </div>
+            <!-- *2 -->
+            <div class="input-group col-span-2">
+              <label for="need-date" class="field-title"
+                >When do you need it?</label
+              >
+              <input
+                id="need-date"
+                type="text"
+                name=""
+                placeholder="A date, or just asking"
+                class="form-input"
+              />
+              <span class="error-text"></span>
+            </div>
+            <div class="input-group col-span-2">
+              <label for="Your-message" class="field-title">Your message</label>
+              <textarea
+                name="Your-message"
+                id="Your-message"
+                placeholder="Tell us about"
+                maxlength="5000"
+                class="form-input contact-teatarea"
+              ></textarea>
+            </div>
+            <div class="franchise-cta col-span-2">
+              <input type="submit" value="Submit" class="button-primary" />
+              <div class="franchise-cta-text">
+                We reply within one working day, usually much sooner.
+              </div>
+            </div>
+          </form>
+          <div class="success-message" style="display: none">Thành công</div>
+          <div class="error-message" style="display: none">Lỗi rồi ^-^</div>
+        </div>
+      </div>
+      <!-- r -->
+      <div class="hero-contact-right">
+        <div class="contact-schedule-box">
+          <div class="contatc-schedulo-info">
+            <div class="pre-title">bakery hours</div>
+            <h3 class="contact-schedule-title">When the ovens are on</h3>
+          </div>
+          <div class="contatc-schedulo-list">
+            <!-- *3 -->
+            <div class="contact-schedule-item">
+              <div class="contact-schedule-label">Monday to Friday</div>
+              <div class="contact-schedule-value">6:30 AM – 5 PM</div>
+            </div>
+            <div class="glance-divider"></div>
+            <!-- *3 -->
+            <div class="contact-schedule-item">
+              <div class="contact-schedule-label">Satuday</div>
+              <div class="contact-schedule-value">7:00 AM – sold out</div>
+            </div>
+            <div class="glance-divider"></div>
+            <!-- *3 -->
+            <div class="contact-schedule-item">
+              <div class="contact-schedule-label">Sunday</div>
+              <div class="contact-schedule-value">7 AM – 2 PM</div>
+            </div>
+            <div class="glance-divider"></div>
+
+            <!-- *3 -->
+            <div class="contact-schedule-item">
+              <div class="contact-schedule-label">Public holiday</div>
+              <div class="contact-schedule-value text-[#d9a876]">Closed</div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-follow-card">
+          <div class="contact-follow-top">
+            <h3 class="heading-h5">Follow the bake</h3>
+            <p class="contact-follow-description">
+              Daily bakes, sold-out alerts, and seasonal drops land here first.
+            </p>
+          </div>
+          <div class="contact-follow-middle">
+            <a
+              href="https://www.youtube.com/"
+              target="_blank"
+              class="contact-follow-button w-inline-block"
+            >
+              <img
+                loading="lazy"
+                src="https://cdn.prod.website-files.com/6a8580098559a09c3fa0c3e5/6a86b25ccc1fe003114d9a44_a51ab7ed010a415170cd93a2a29d96dd_youtube-logo.svg"
+                alt="Social Icon"
+                class="contact-follow-icon"
+              />
+              <div class="contact-follow-info">
+                <div class="contact-follow-title">Ovenly on YouTube</div>
+                <div class="contact-follow-text">Watch the 4 AM shift</div>
+              </div>
+            </a>
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              class="contact-follow-button w-inline-block"
+            >
+              <img
+                loading="lazy"
+                src="https://cdn.prod.website-files.com/6a8580098559a09c3fa0c3e5/6a86c2e85a418f6ca61ea82d_instagram.svg"
+                alt="Social Icon"
+                class="contact-follow-icon"
+              />
+              <div class="contact-follow-info">
+                <div class="contact-follow-title">@ovenly</div>
+                <div class="contact-follow-text">
+                  Daily bakes &amp; specials
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="contact-follow-bottom">
+            <a href="mailto:hello@ovenly.com" class="contact-follow-link"
+              >hello@ovenly.com</a
+            >
+            <a href="tel:(555)123-4567" class="contact-follow-link"
+              >(555) 123-4567</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-spacing-bottom">
+  <div class="my-container">
+    <!-- title: ssss -->
+    <div class="section-contact-title">
+      <div class="hero-contact-caption">
+        <div class="pre-title">Come say hello</div>
+        <h2 class="">Three ovens, one <span>standard.</span></h2>
+      </div>
+    </div>
+    <!-- list -->
+    <div class="grid-location-list my-scroll active">
+      <!-- card 1-->
+      <div class="location-card">
+        <div class="location-img-holder">
+          <img
+            src="/images/location1.webp"
+            alt="location image"
+            class="location-image"
+          />
+          <div class="location-badge">The original</div>
+        </div>
+        <div class="location-content">
+          <div class="location-info">
+            <h3 class="heading-h6">Baker Street</h3>
+            <div class="location-list">
+              <div class="location-item">
+                <img
+                  src="/images/icon-location-1.svg"
+                  alt="icon location"
+                  class="location-icon"
+                />
+                <div>142 Baker Street, Portland, OR 97201</div>
+              </div>
+              <div class="location-item">
+                <img
+                  src="/images/icon-location-2.svg"
+                  alt="icon location"
+                  class="location-icon"
+                />
+                <div class="location-detail">
+                  <div>142 Baker Street, Portland, OR 97201</div>
+                  <div>Weekends 7 AM until sold out</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="location-link">Get direction</div>
+        </div>
+      </div>
+      <!-- card 2-->
+      <div class="location-card">
+        <div class="location-img-holder">
+          <img
+            src="/images/location2.webp"
+            alt="location image"
+            class="location-image"
+          />
+          <div class="location-badge">The original</div>
+        </div>
+        <div class="location-content">
+          <div class="location-info">
+            <h3 class="heading-h6">Baker Street</h3>
+            <div class="location-list">
+              <div class="location-item">
+                <img
+                  src="/images/icon-location-1.svg"
+                  alt="icon location"
+                  class="location-icon"
+                />
+                <div>142 Baker Street, Portland, OR 97201</div>
+              </div>
+              <div class="location-item">
+                <img
+                  src="/images/icon-location-2.svg"
+                  alt="icon location"
+                  class="location-icon"
+                />
+                <div class="location-detail">
+                  <div>142 Baker Street, Portland, OR 97201</div>
+                  <div>Weekends 7 AM until sold out</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="location-link">Get direction</div>
+        </div>
+      </div>
+      <!-- card 3-->
+      <div class="location-card">
+        <div class="location-img-holder">
+          <img
+            src="/images/location3.webp"
+            alt="location image"
+            class="location-image"
+          />
+          <div class="location-badge">The original</div>
+        </div>
+        <div class="location-content">
+          <div class="location-info">
+            <h3 class="heading-h6">Baker Street</h3>
+            <div class="location-list">
+              <div class="location-item">
+                <img
+                  src="/images/icon-location-1.svg"
+                  alt="icon location"
+                  class="location-icon"
+                />
+                <div>142 Baker Street, Portland, OR 97201</div>
+              </div>
+              <div class="location-item">
+                <img
+                  src="/images/icon-location-2.svg"
+                  alt="icon location"
+                  class="location-icon"
+                />
+                <div class="location-detail">
+                  <div>142 Baker Street, Portland, OR 97201</div>
+                  <div>Weekends 7 AM until sold out</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="" class="location-link">Get direction</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-spacing-bottom">
+  <div class="my-container">
+    <div class="grid-order-list">
+      <!-- Card 1: Custom cakes -->
+      <div class="order-item">
+        <div class="order-info">
+          <div class="pre-title text-gray">Custom cakes</div>
+          <h2 class="heading-h5">Ordering a celebration cake</h2>
+          <p class="text-gray-1">
+            Tell us the occasion, flavour, and guest count. We'll come back with
+            a quote and a sketch before anything goes in the oven.
+          </p>
+        </div>
+
+        <div class="order-list">
+          <div class="order-divider"></div>
+          <div class="order-feature-item">
+            <div class="order-feature-box">
+              <img
+                src="https://cdn.prod.website-files.com/6a8580098559a09c3fa0c3e5/6a86f235168456268e097bf3_clock.svg"
+                loading="lazy"
+                alt="Icon"
+                class="order-feature-icon"
+              />
+            </div>
+            <div class="order-feature-info">
+              <div class="order-feature-text">Lead time</div>
+              <div class="text-gray-1">5 days minimum</div>
+            </div>
+          </div>
+
+          <div class="order-divider"></div>
+          <div class="order-feature-item">
+            <div class="order-feature-box">
+              <img
+                src="https://cdn.prod.website-files.com/6a8580098559a09c3fa0c3e5/6a8c10cb1621e066e9f94c50_email.svg"
+                loading="lazy"
+                alt="Email Icon"
+                class="order-feature-icon"
+              />
+            </div>
+            <div class="order-feature-info">
+              <div class="order-feature-text">Where to send it</div>
+              <a href="mailto:orders@ovenly.com" class="order-link"
+                >orders@ovenly.com</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <a
+            data-wf--button--variant="gray-1"
+            href="#hero-form"
+            class="button-primary"
+          >
+            Start a cake order
+          </a>
+        </div>
+      </div>
+      <!-- Card 2: Party orders -->
+      <div class="order-item">
+        <div class="order-info">
+          <div class="pre-title text-organce">Party orders</div>
+          <h2 class="heading-h5-card2">Feeding a crowd?</h2>
+          <p class="text-gray-300 text-[14px]">
+            Tell us the occasion, flavour, and guest count. We'll come back with
+            a quote and a sketch before anything goes in the oven.
+          </p>
+        </div>
+        <div class="order-list">
+          <div class="order-divider"></div>
+
+          <div class="order-feature-item">
+            <div class="order-feature-box bg-gray5-op10">
+              <img
+                src="https://cdn.prod.website-files.com/6a8580098559a09c3fa0c3e5/6a87e71b2757720d0a9fe16a_clock-.svg"
+                loading="lazy"
+                alt="Contact Icon"
+                class="order-feature-icon"
+              />
+            </div>
+            <div class="order-feature-info">
+              <div class="order-feature-text text-primary">Notice needed</div>
+              <div class="text-gray-5">5 days minimum</div>
+            </div>
+          </div>
+
+          <div class="order-divider"></div>
+
+          <div class="order-feature-item">
+            <div class="order-feature-box bg-gray5-op10">
+              <img
+                src="https://cdn.prod.website-files.com/6a8580098559a09c3fa0c3e5/6a87e71b3f73ca32480027b1_call.svg"
+                loading="lazy"
+                alt="Contact Icon"
+                class="order-feature-icon"
+              />
+            </div>
+            <div class="order-feature-info">
+              <div class="order-feature-text text-primary">Call to plan</div>
+              <a href="tel:(555)123-4567" class="order-link text-gray-5"
+                >(555) 123-4567</a
+              >
+            </div>
+          </div>
+        </div>
+        <!-- nut -->
+        <div>
+          <a
+            data-wf--button--variant="base"
+            href="/contact"
+            aria-current="page"
+            class="button-primary"
+          >
+            Plan a party order
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- pop up -->
+<!-- Modal thông báo giữa màn hình -->
+<div id="success-modal" class="modal-overlay">
+  <div class="modal-card">
+    <div class="modal-icon">✓</div>
+    <h3 class="modal-title">Gửi thành công!</h3>
+    <button type="button" id="close-modal-btn" class="modal-btn">Đóng</button>
+  </div>
+</div>

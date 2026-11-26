@@ -1,0 +1,50 @@
+<div class="nav p-4 pb-20">
+  <div class="grid-nav flex justify-between items-center">
+    <!-- 1. trái -->
+    <a class="logo" href="/">
+      <img src="/images/logo.svg" alt="logo" />
+    </a>
+    <!-- 2. phải -->
+    <nav class="hidden min-[992px]:flex nav-menu">
+      <a href="/menu/">Menu</a>
+      <a href="">Franchise</a>
+      <a href="">Sesonal</a>
+      <a href="">Blog/Recipes</a>
+    </nav>
+    <div class="flex justify-between items-center">
+      <div class="hidden md:flex btn-nav md:pr-4 lg:pr-0">
+        <a href="/contact/">Plan a visit</a>
+      </div>
+      <div>
+        <!-- nút hamberger -->
+        <details class="w-full min-[992px]:hidden">
+          <summary class="block list-none bar-3">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+              />
+            </svg>
+          </summary>
+          <!-- menu -->
+          <nav
+            class="z-40 fixed left-4 right-4 bg-white mt-6 px-6 py-3 rounded-3xl nav-menu flex flex-col"
+          >
+            <a href="/menu/">Menu</a>
+            <a href="">Franchise</a>
+            <a href="">Sesonal</a>
+            <a href="">Blog/Recipes</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </div>
+</div>
