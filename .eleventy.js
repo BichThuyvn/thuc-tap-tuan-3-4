@@ -9,7 +9,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("videos");
 
   return {
-    // pathPrefix: "/thuc-tap-tuan-3-4/",
+    pathPrefix: "/thuc-tap-tuan-3-4/",
     dir: {
       input: ".", // Thư mục gốc chứa source code
       includes: "_includes", // Nơi để các component/layout tái sử dụng
